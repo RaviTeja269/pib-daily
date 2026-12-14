@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T07:29:16+05:30",
+ "generated_at": "2026-12-14T12:41:32+05:30",
  "days": [
   {
    "date": "2026-12-14",
-   "total": 12,
+   "total": 29,
    "must": 0,
    "good": 0,
-   "skim": 0,
-   "skip": 12,
+   "skim": 3,
+   "skip": 26,
    "ap": 0,
    "sample": false
   },
